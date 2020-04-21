@@ -1,0 +1,34 @@
+<b>1) About Application (required):</b>
+       
+<b>2) Related Information (e.g. links)</b>
+
+<b>3) Database Contents (optional – also can be in own panel)</b><br>
+
+<b>4) Background & Acknowledgments (optional – also can be in own panel)</b>
+
+<b>5) Contacts (required – also can be in own panel)</b>
+
+<b>6) Disclaimer (also can be in own panel)</b>
+
+<b>7) Application Instructions</b>
+<div id="mapHelp" class="maphelp theme-color hide-mobile ui-draggable ui-draggable-handle" title="" draggable="true">
+			<div class="mapHelp-title uppercase noselect">Map Viewer Quick Guide</div>
+			<a id="help-close" class="close" data-title="Close"></a>
+
+			<!-- <p>Check out the UGS topomap viewer's <a href='https://ngmdb.usgs.gov/maps/topoview/help' style='text-decoration: underline' target='_blank'>detailed help guides</a> or thier quick start <a href='https://www.youtube.com/watch?v=kOpe3WXsZrQ' style='text-decoration: underline' target='_blank'>video</a>. Have a question? If you can't find an answer <a href='' style='text-decoration: underline' target='_blank'>email us</a>. We're here to help.</p>
+			--> <hr>
+            <p> The 3D map responds to keyboard navigation keys (←↑↓→), as well as mouse wheel zooming and drag panning. If you have questions, don't hesitate to contact us <a href="https://wp.me/P5HpmR-7TW" target="_blank">by email</a> or by phone at 801-537-3300.</p>
+            <p class="helpicon zoominhelp">–&nbsp;Click to zoom in.<br>   <i>Double-click or scroll mouse forward to zoom in at cursor.</i></p>
+            <p class="helpicon zoomouthelp">–&nbsp;Click to zoom out.<br>   <i>Scroll mouse backward.</i></p>
+			<p class="helpicon homehelp">–&nbsp;Click to zoom to the full extent of the geologic maps.</p>
+            <p class="helpicon tilthelp">–&nbsp;Tilt the map view between 3D angles<br>   <i>Right-click and drag mouse forward. (Not available on most mobile devices)</i></p>
+            <p class="helpicon rotatehelp">–&nbsp;Rotate the map view between 3D angles. <br>   <i>Right-click and drag map sideways. (Not available on most mobile devices)</i></p>
+            <p class="helpicon basehelp">–&nbsp;Toggle between the three available basemaps.</p>
+            <p class="helpicon shophelp">–&nbsp;Click to purchase hard-copy plots of maps at the Natural Resources Map &amp; Bookstore.</p>
+			<p class="helpicon commenthelp">–&nbsp;Contact us with your comments and/or suggestions.</p>
+            <p class="helpicon clickhelp">–&nbsp;Switch click options between 1- identifying geologic unit descriptions and 2- downloading map data.</p>
+            <p class="helpicon searchhelp">–&nbsp;Search by map name to find maps using the keyword search. Partial map name searches are supported by default.</p>
+            <p class="helpicon opacityhelp">–&nbsp;Use the slider to adjust the opacity of the geologic maps.</p>
+			<p class="helpicon locatehelp">–&nbsp;Instantly zoom to a location by entering a city, zip code, address, or lat/long pair.</p>
+			<p class="helpicon filterhelp">–&nbsp;Layer Manager and Filter Scale. Turn on and off scale layers (such as 1:500,000 statewide map or 1:24,000 detailed maps). Also you can click on the cog button to change the visible scale range for that layer.</p>
+		</div>
