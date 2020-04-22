@@ -14,15 +14,28 @@ Custom
 
 <h3><b>Project Scope:</b></h3>
 <b>1) What data layer(s) do you want? (point/polygon/line/raster)</b>
+-1:500k scale geologic map
+-Intermediate scale geologic maps
+-1:24k scale geologic maps
+-Geologic map footprints
 
 <b>2) What do you want the popups to look like?</b>
+-In "Unit Descriptions"-mode: Return the geologic unit description of the map you are seeing on the map.
+Title: (Geologic symbol): (Geologic map unit name)
+Content: (Unit description)
+
+-In "Map Downloads"-mode: Return the largest-scale map available for download first on click. User must be able to cycle through the other scale maps available for download at the point as well.
+<img src="https://i.imgur.com/D6wGUGwg.png">
 
 <b>3) What attributes do you want shown in the popups?</b>
 -See Martha's DB Design Wiki (wiki or something of Martha's choosing)
 
 <b>4) What layers do you want on by default?</b>
--All
+-1:500k scale geologic map
+-Intermediate scale geologic maps
+-1:24k scale geologic maps
 
 <b>5) What kind of search functionality do you need (if any)?</b>
+-Need to be able to search both by map and place name.
 
 <b>6) Please outline any other functionality you require in this document:</b>
